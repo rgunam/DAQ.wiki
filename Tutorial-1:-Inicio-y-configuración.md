@@ -83,12 +83,11 @@ int main(void)
     for(;;)
     {
         // Blink LED
-        LED_Write(1u);
-        CyDelay(200u);
-        LED_Write(0u);
+        LED_Write(1u); // Nivel lógico alto en el pin LED (encendido)
+        CyDelay(200u); // Espera 200 microsegundos en nivel alto
+        LED_Write(0u); // Nivel lógico bajo en el pin LED (apagado)
         
-        // Wait 1 second
-        CyDelay(1000u);
+        CyDelay(1000u); // Espera 1000 microsegundos en nivel alto
     }
 }
 /* [] END OF FILE */
