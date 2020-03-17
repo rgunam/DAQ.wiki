@@ -1,7 +1,8 @@
 ## Instalación y configuración de la tarjeta PSoC 5LP
 
 1. Descargar e instalar el ambiente de desarrollo integrado (IDE) [PSoC Creator](https://www.cypress.com/products/psoc-creator-integrated-design-environment-ide)
-  ** Es necesario registrarse en la página de Cypress para poder descargar e instalar el software.
+
+ _ *Nota: Es necesario registrarse en la página de Cypress para poder descargar e instalar el software._
 
 2. Conectar la tarjeta PSoC 5LP al puerto USB de la computadora empleando el conector J10 de la siguiente figura
 ![](https://github.com/rgunam/DAQ/blob/master/img/psoc5lp.png)
@@ -105,4 +106,4 @@ _Nota: La letra `u` al final de los números `1`,`200`,`0` y `1000` indica que e
 
 ![](https://github.com/rgunam/DAQ/blob/master/img/target.png)
 
-* Finalmente, da click en `Ok-Connect` y verifica que la salida muestre la layenda `Device ... was successfully programmed'.
+* Finalmente, da click en `Ok-Connect` y verifica que la salida muestre la layenda `Device ... was successfully programmed`.
