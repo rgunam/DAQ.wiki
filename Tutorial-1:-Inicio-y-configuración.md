@@ -49,11 +49,9 @@ Dado que en este ejemplo, el pin no estará conectado con otros componentes del 
 ![](https://github.com/rgunam/DAQ/blob/master/img/config.png)
 
 ### c) Asignación de pines
-Antes de construir el proyecto, es necesario indicar cual pin será usado para la señal digital. 
-Before building the project, you must tell PSoC Creator which pin to use for the digital signal. On the perfect-cell board, the blue LED is mapped to pin P2[0].
+Antes de construir el proyecto, es necesario indicar cual pin será usado para la señal digital. En la tarjeta **CY8CKIT-059** existe un LED disponible para el usuario, y está conecto en el **pin** 1 del puerto 2**, (P2[1]). Entonces, es necesario hacer dicha asignación:
 
-Double click the blink-led.cydwr (Cypress design-wide resources) file in the Workspace Explorer.
-
-Select the Pins tab at the bottom to show the pin configuration of the project. You will see a graphic of the PSoC chip with a description of the I/O pins and routing results.
-
-Select P2[0] in the Port drop down menu.
+* Doble clic en el ícono `Pins` en la barra del lado izquierdo, justo debajo de `Design Wide Resources`. 
+* Aparecerá una ventana con el gráfico del chip PSoC y la distribución de terminales
+* Del lado derecho del gráfico, frente a la palabra `LED`, seleccione P2[1] de la lista en el menú `Port`.
+![](https://github.com/rgunam/DAQ/blob/master/img/pin.png)
