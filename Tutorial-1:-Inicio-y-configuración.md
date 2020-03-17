@@ -97,7 +97,7 @@ _Nota: La letra `u` al final de los números `1`,`200`,`0` y `1000` indica que e
 
 * Para construir nuevamente el código, es necesario ir a `Build` y seleccionar `Build blink-led`.
 
-### Descarga del programa en el microcontrolador 
+### f) Descarga del programa en el microcontrolador 
 * Verifica que la tarjeta PSoC 5LP esté conectada a la PC.
 * Confirma que el programador esté conecto a PSoC Creator a través del puerto USB
 * Selecciona en el menú, `Debug-Select Debug Target...` y aparecerá un cuadro con el dispositivo encontrado `KitProg/xxxxxxxxx`, dar click en `Close`.
