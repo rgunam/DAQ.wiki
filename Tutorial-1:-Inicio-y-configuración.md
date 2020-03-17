@@ -99,7 +99,8 @@ _Nota: La letra `u` al final de los números `1`,`200`,`0` y `1000` indica que e
 ### Descarga del programa en el microcontrolador 
 * Verifica que la tarjeta PSoC 5LP esté conectada a la PC.
 * Confirma que el programador esté conecto a PSoC Creator a través del puerto USB
-* Selecciona en el menú, `Debug-Select Debug Target...` y aparecerá un cuadro con el dispositivo encontrado `KitProg/xxxxxxxxx', dar click en `Close`.
-* Selecciona en el menú, `Debug-Program...`, nuevamente aparacerá una ventana similar, selecciona el dispositivo `KitProg/xxxxxxxxx', y da click en `Port-acquire`.
+* Selecciona en el menú, `Debug-Select Debug Target...` y aparecerá un cuadro con el dispositivo encontrado `KitProg/xxxxxxxxx`, dar click en `Close`.
+* Selecciona en el menú, `Debug-Program...`, nuevamente aparacerá una ventana similar, selecciona el dispositivo `KitProg/xxxxxxxxx`, y da click en `Port-acquire`.
 *Aparecerá el nombre de nuestra tarjeta de desarrollo y microcontrolador `PSoC 5LP CY8C5888LT*-LP097`, selecciona el dispositivo.
-*Finalmente, da click en `Ok-Connect`.
+![](https://github.com/rgunam/DAQ/blob/master/img/target.png)
+*Finalmente, da click en `Ok-Connect` y verifica que la salida muestre la layenda `Device ... was successfully programmed'.
