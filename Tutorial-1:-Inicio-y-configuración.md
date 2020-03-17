@@ -26,7 +26,7 @@ Sí el dispositivo correcto no aparecé por default en la lista, seleccionalo ha
 ***
 ## Primer proyecto: Hola Mundo!
 Este proyecto tiene como objetivo familiarizarse con el ambiente de desarrollo.
-# a) Colocar componentes
+### a) Colocar componentes
 Primero, abrir el archivo `TopDesign.cysch`, ubicado en la parte superior de la barra del lado izquierdo.
 Este archivo contiene el **esquemático** para colocar los componentes analógicos y digitales del proyecto.
 
@@ -36,3 +36,14 @@ Jala el componente `Digital Output Pin` hacia la hoja en blanco del esquemático
 
 ![](https://github.com/rgunam/DAQ/blob/master/img/schem.png)
 _Nota: PSoC Creator tiene muchos componentes útiles. Para encontrar proyectos de ejemplo y la documentación de cada uno, solo basta con hacer click derecho sobre el componente._
+
+### b) Configuración del componente
+Hacer doble click en el símbolo `Digital Output Pin` colocado en el esquemático y selecciona `Configure`. Aparecerá una nueva ventana que permitirá editar las propiedades del componente.
+
+Cambie el nombre del componente a **LED**
+
+_Nota: El nombre del componente debe coincidir en futuros pasos, por lo que es necesario asegurarse del uso de mayúsculas y minúsculas._
+
+Dado que en este ejemplo, el pin no estará conectado con otros componentes del PSoC, deshabilite la opción `HW Connection`.
+
+![](https://github.com/rgunam/DAQ/blob/master/img/config.png)
