@@ -55,3 +55,10 @@ Antes de construir el proyecto, es necesario indicar cual pin será usado para l
 * Aparecerá una ventana con el gráfico del chip PSoC y la distribución de terminales
 * Del lado derecho del gráfico, frente a la palabra `LED`, seleccione P2[1] de la lista en el menú `Port`.
 ![](https://github.com/rgunam/DAQ/blob/master/img/pin.png)
+
+### d) Generar el código fuente del componente
+Es momento de construir el proyecto para generar el código fuente API para el componente. 
+
+*Del menú `Build`, seleccionar `Build blink-led`.
+*Sí no hubo errores, deberá aparecer la leyenda `Build succeed` en la ventana inferior de salida (Output).
+![](https://github.com/rgunam/DAQ/blob/master/img/out.png)
