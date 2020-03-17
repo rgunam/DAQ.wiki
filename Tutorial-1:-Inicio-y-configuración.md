@@ -74,21 +74,32 @@ Ahora es necesario escribir el código que hará funcionar al LED.
 PSoC Creator genera prácticamente todo el código necesario para este proyecto. En particular, el más importante es el código principal. Abrir `main.c` haciendo doble click sobre el archiv, ubicado en la carpeta `Source Files`.
 
 En este ejemplo, el funcionamiento del programa es correr indefinidamente (_loop_ infinito) un programa que enciende y apague un LED durante un tiempo específico. El código es el siguiente
-```
+```c
 #include <project.h>
 int main(void)
 {
     CyGlobalIntEnable; /* Enable global interrupts. */
 
-    for(;;)
+    for(;;) //loop infinito
     {
         // Blink LED
         LED_Write(1u); // Nivel lógico alto en el pin LED (encendido)
-        CyDelay(200u); // Espera 200 microsegundos en nivel alto
+        CyDelay(200u); // Espera 200 milisegundos en nivel alto
         LED_Write(0u); // Nivel lógico bajo en el pin LED (apagado)
         
-        CyDelay(1000u); // Espera 1000 microsegundos en nivel alto
+        CyDelay(1000u); // Espera 1000 milisegundos en nivel alto
     }
 }
 /* [] END OF FILE */
 ```
+_Nota: La letra `u` al final de los números `1`,`200`,`0` y `1000` indica que el tipo de datos es sin signo: `unsigned`.
+
+* Para construir nuevamente el código, es necesario ir a `Build` y seleccionar `Build blink-led`.
+
+### Descarga del programa en el microcontrolador 
+* Verifica que la tarjeta PSoC 5LP esté conectada a la PC.
+* Confirma que el programador esté conecto a PSoC Creator a través del puerto USB
+* Selecciona en el menú, `Debug-Select Debug Target...` y aparecerá un cuadro con el dispositivo encontrado `KitProg/xxxxxxxxx', dar click en `Close`.
+* Selecciona en el menú, `Debug-Program...`, nuevamente aparacerá una ventana similar, selecciona el dispositivo `KitProg/xxxxxxxxx', y da click en `Port-acquire`.
+*Aparecerá el nombre de nuestra tarjeta de desarrollo y microcontrolador `PSoC 5LP CY8C5888LT*-LP097`, selecciona el dispositivo.
+*Finalmente, da click en `Ok-Connect`.
