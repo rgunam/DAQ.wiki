@@ -25,3 +25,11 @@ Sí el dispositivo correcto no aparecé por default en la lista, seleccionalo ha
 
 ***
 ## Primer proyecto: Hola Mundo!
+Este proyecto tiene como objetivo familiarizarse con el ambiente de desarrollo.
+# a) Colocar componentes
+Primero, abrir el archivo `TopDesign.cysch`, ubicado en la parte superior de la barra del lado izquierdo.
+Este archivo contiene el **esquemático** para colocar los componentes analógicos y digitales del proyecto.
+
+En la barra del lado derecho, localiza `Digital Output Pin` en el grupo `Ports and Pins` del catalógo `Cypress Component Catalog`. 
+
+Jala el componente `Digital Output Pin` hacia la hoja en blanco del esquemático. 
