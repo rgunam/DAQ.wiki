@@ -22,3 +22,6 @@ Sí el dispositivo correcto no aparecé por default en la lista, seleccionalo ha
 6. En la siguiente ventana, seleccione la opción `Empty schematic`. Nombre al Workspace `blink-led`, con el nombre del proyecto `blink-led`. Defina la ruta del directorio (`Location`), se recomienda crear una carpeta por cada proyecto.
 
 ![](https://github.com/rgunam/DAQ/blob/master/img/create.png)
+
+***
+## Primer proyecto: Hola Mundo!
