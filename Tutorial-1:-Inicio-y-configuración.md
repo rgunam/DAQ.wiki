@@ -5,3 +5,8 @@
 
 2. Conectar la tarjeta PSoC 5LP al puerto USB de la computadora empleando el conector J10 de la siguiente figura
 ![](https://github.com/rgunam/DAQ/blob/master/img/psoc5lp.png)
+
+3. Iniciar PSoC Creator
+Encuentre el ícono de PSoC Creator 4.x para lanzar la herramienta.
+
+4. Crear un nuevo proyecto navegando a `File -> New -> Project...`
