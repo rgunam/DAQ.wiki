@@ -35,4 +35,4 @@ En la barra del lado derecho, localiza `Digital Output Pin` en el grupo `Ports a
 Jala el componente `Digital Output Pin` hacia la hoja en blanco del esquemático. 
 
 ![](https://github.com/rgunam/DAQ/blob/master/img/schem.png)
-_Nota: PSoC Creator tiene muchos componentes útiles. Para encontrar proyectos de ejemplo y la documentación de cada uno, solo basta con hacer click derecho sobre el componente. 
+_Nota: PSoC Creator tiene muchos componentes útiles. Para encontrar proyectos de ejemplo y la documentación de cada uno, solo basta con hacer click derecho sobre el componente._
