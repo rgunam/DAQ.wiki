@@ -74,7 +74,8 @@ Ahora es necesario escribir el código que hará funcionar al LED.
 PSoC Creator genera prácticamente todo el código necesario para este proyecto. En particular, el más importante es el código principal. Abrir `main.c` haciendo doble click sobre el archiv, ubicado en la carpeta `Source Files`.
 
 En este ejemplo, el funcionamiento del programa es correr indefinidamente (_loop_ infinito) un programa que enciende y apague un LED durante un tiempo específico. El código es el siguiente
-`#include <project.h>
+`
+#include <project.h>
 
 int main(void)
 {
@@ -92,4 +93,5 @@ int main(void)
     }
 }
 
-/* [] END OF FILE */`
+/* [] END OF FILE */
+`
