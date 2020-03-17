@@ -4,3 +4,4 @@
   ** Es necesario registrarse en la página de Cypress para poder descargar e instalar el software.
 
 2. Conectar la tarjeta PSoC 5LP al puerto USB de la computadora empleando el conector J10 de la siguiente figura
+![](https://github.com/rgunam/DAQ/blob/master/img/psoc5lp.png)
