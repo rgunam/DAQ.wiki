@@ -33,3 +33,5 @@ Este archivo contiene el **esquemático** para colocar los componentes analógic
 En la barra del lado derecho, localiza `Digital Output Pin` en el grupo `Ports and Pins` del catalógo `Cypress Component Catalog`. 
 
 Jala el componente `Digital Output Pin` hacia la hoja en blanco del esquemático. 
+
+![](https://github.com/rgunam/DAQ/blob/master/img/schem.png)
