@@ -15,6 +15,10 @@ Encuentre el ícono de PSoC Creator 4.x para lanzar la herramienta.
 
 ![](https://github.com/rgunam/DAQ/blob/master/img/fig1.png)
 
-Sí el dispositivo correcto no aparecé por default en la lista, seleccionalo haciendo click en `Launch Device Selector...` y aparacerá una ventana como la siguiente
+Sí el dispositivo correcto no aparecé por default en la lista, seleccionalo haciendo click en `Launch Device Selector...` y aparacerá una ventana como la siguiente y dar click en OK
 
 ![](https://github.com/rgunam/DAQ/blob/master/img/fig2.png)
+
+6. En la siguiente ventana, seleccione la opción `Empty schematic`. Nombre al Workspace `blink-led`, con el nombre del proyecto `blink-led`. Defina la ruta del directorio (`Location`), se recomienda crear una carpeta por cada proyecto.
+
+![](https://github.com/rgunam/DAQ/blob/master/img/create.png)
