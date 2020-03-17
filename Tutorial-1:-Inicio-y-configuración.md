@@ -44,6 +44,16 @@ Cambie el nombre del componente a **LED**
 
 _Nota: El nombre del componente debe coincidir en futuros pasos, por lo que es necesario asegurarse del uso de mayúsculas y minúsculas._
 
-Dado que en este ejemplo, el pin no estará conectado con otros componentes del PSoC, deshabilite la opción `HW Connection`.
+Dado que en este ejemplo, el pin no estará conectado con otros componentes del PSoC, deshabilite la opción `HW Connection`, y de que clik en OK.
 
 ![](https://github.com/rgunam/DAQ/blob/master/img/config.png)
+
+### c) Asignación de pines
+Antes de construir el proyecto, es necesario indicar cual pin será usado para la señal digital. 
+Before building the project, you must tell PSoC Creator which pin to use for the digital signal. On the perfect-cell board, the blue LED is mapped to pin P2[0].
+
+Double click the blink-led.cydwr (Cypress design-wide resources) file in the Workspace Explorer.
+
+Select the Pins tab at the bottom to show the pin configuration of the project. You will see a graphic of the PSoC chip with a description of the I/O pins and routing results.
+
+Select P2[0] in the Port drop down menu.
