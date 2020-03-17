@@ -52,13 +52,44 @@ Dado que en este ejemplo, el pin no estará conectado con otros componentes del 
 Antes de construir el proyecto, es necesario indicar cual pin será usado para la señal digital. En la tarjeta **CY8CKIT-059** existe un LED disponible para el usuario, y está conecto en el **pin** 1 del puerto 2**, (P2[1]). Entonces, es necesario hacer dicha asignación:
 
 * Doble clic en el ícono `Pins` en la barra del lado izquierdo, justo debajo de `Design Wide Resources`. 
+
 * Aparecerá una ventana con el gráfico del chip PSoC y la distribución de terminales
+
 * Del lado derecho del gráfico, frente a la palabra `LED`, seleccione P2[1] de la lista en el menú `Port`.
+
 ![](https://github.com/rgunam/DAQ/blob/master/img/pin.png)
 
 ### d) Generar el código fuente del componente
 Es momento de construir el proyecto para generar el código fuente API para el componente. 
 
 *Del menú `Build`, seleccionar `Build blink-led`.
-*Sí no hubo errores, deberá aparecer la leyenda `Build succeed` en la ventana inferior de salida (Output).
+
+*Sí no hubo errores, deberá aparecer la leyenda `Build succeed` en la ventana inferior de salida (Output).+
 ![](https://github.com/rgunam/DAQ/blob/master/img/out.png)
+
+Ahora es necesario escribir el código que hará funcionar al LED. 
+
+### e) Escritura del código
+
+PSoC Creator genera prácticamente todo el código necesario para este proyecto. En particular, el más importante es el código principal. Abrir `main.c` haciendo doble click sobre el archiv, ubicado en la carpeta `Source Files`.
+
+En este ejemplo, el funcionamiento del programa es correr indefinidamente (_loop_ infinito) un programa que enciende y apague un LED durante un tiempo específico. El código es el siguiente
+`#include <project.h>
+
+int main(void)
+{
+    CyGlobalIntEnable; /* Enable global interrupts. */
+
+    for(;;)
+    {
+        // Blink LED
+        LED_Write(1u);
+        CyDelay(200u);
+        LED_Write(0u);
+        
+        // Wait 1 second
+        CyDelay(1000u);
+    }
+}
+
+/* [] END OF FILE */`
