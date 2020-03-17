@@ -10,3 +10,8 @@
 Encuentre el ícono de PSoC Creator 4.x para lanzar la herramienta.
 
 4. Crear un nuevo proyecto navegando a `File -> New -> Project...`
+
+5. Posteriormente, deberá seleccionarse el dispositivo con el que se trabajará. Asegurarse de seleccionar **PSoC 5LP** y **CY8C5888LTI-LP097**.
+![](https://github.com/rgunam/DAQ/blob/master/img/fig1.png)
+Sí el dispositivo correcto no aparecé por default en la lista, seleccionalo haciendo click en `Launch Device Selector...` y aparacerá una ventana como la siguiente
+![](https://github.com/rgunam/DAQ/blob/master/img/fig2.png)
