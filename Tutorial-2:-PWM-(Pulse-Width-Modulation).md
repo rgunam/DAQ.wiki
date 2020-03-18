@@ -6,5 +6,4 @@ En este caso se recomienda nombrar al Workspace como PWM.
 
 ### b) Colocar componentes
 Abrir el archivo `TopDesign.cysch` y colocar el componente `PWM`, ubicada en `Digital` y en el submenú `Functions`.
-
 ![](https://github.com/rgunam/DAQ/blob/master/img/PWM.png)
