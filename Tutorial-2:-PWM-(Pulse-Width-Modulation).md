@@ -93,5 +93,16 @@ Similar al ejemplo Hola Mundo! del Tutorial 1, la señal PWM que acabamos de gen
 
 ***
 # ACTIVIDAD PARA ENTREGAR
+1) Modifique la aplicación anterior para que la señal PWM tenga una frecuencia de 50 kHz.
+2) Modifique el ciclo de trabajo de señal al 25 y al 75%.
 
-Realice una aplicación en el PSoC 5 que, mediante señales PWM, controle la intensidad lúminica del LED de la tarjeta de desarrollo. El control de intensidad debe ser **gradual** (comenzando desde estar totalmente apagado hasta llegar a su brillo máximo), y repetirse infinitamente.
+¿Que efectos se observan ?
+
+
+3) Realice una aplicación en el PSoC 5 que, mediante señales PWM, controle la intensidad luminosa del LED de la tarjeta de desarrollo. El control de intensidad debe ser **gradual** (comenzando desde estar totalmente apagado hasta llegar a su brillo máximo), y repetirse infinitamente.
+Físicamente, hay dos señales PWM involucradas en el problema, y una operación lógica entre ambas 
+
+![](https://github.com/rgunam/DAQ/blob/master/img/app_pwm_led.PNG)
+
+Hint: Es necesario emplear 2 bloques PWM, operando a la misma frecuencia pero con ciclos de trabajo ligeramente distintos.
+
