@@ -22,3 +22,10 @@ En el catálogo de componentes, expandir `Digital - Logic`, coloque un component
 _Para interconectar bloques en el esquemático use la herramienta `Wire Tool`_. Sí el cable de unión es de color verde, significa que la señal es digital.
 
 ![](https://github.com/rgunam/DAQ/blob/master/img/wire.png)
+
+### 5) Señal de reloj
+Todo procesador y sus periféricos asociados deben estar sincronizados con una señal de reloj. Para el bloque PWM es necesario agregar un reloj que determine la frecuencia de la señal que será generada. 
+
+Para ello, en Component Catalog, expanda la carpeta `System folder`, y coloque el componente `Clock` en su diseño, y conectelo a la terminal `clock ` en el bloque PWM.
+
+![](https://github.com/rgunam/DAQ/blob/master/img/clk_pwm.png)
