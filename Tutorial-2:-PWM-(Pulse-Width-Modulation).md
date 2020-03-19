@@ -55,4 +55,28 @@ Es momento de construir el proyecto para generar el código fuente API para el c
 
 *Del menú `Build`, seleccionar `Build PWM`.
 
-*Sí no hubo errores, deberá aparecer la leyenda `Build succeed` en la ventana inferior de salida (Output).+
+*Sí no hubo errores, deberá aparecer la leyenda `Build succeed` en la ventana inferior de salida (Output).
+
+
+### 9) Escritura del código
+
+Abrir `main.c` haciendo doble click sobre el archivo, ubicado en la carpeta `Source Files`.
+
+En este ejemplo, el funcionamiento del programa es correr indefinidamente (_loop_ infinito) un programa que enciende y apague un LED durante un tiempo específico. El código es el siguiente
+```c
+#include "project.h"
+ 
+int main(void)
+{
+    CyGlobalIntEnable; /* Enable global interrupts. */
+ 
+    /* Coloaca aquí la función de inicio del PWM*/
+    PWM_1_Start();
+    for(;;)
+    {
+        /* Place your application code here. */
+    }
+}
+ 
+/* [] END OF FILE */
+```
