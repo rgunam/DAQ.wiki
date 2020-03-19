@@ -15,6 +15,8 @@ Doble click sobre el componente PWM para abrir la ventana de configuración. Cam
 
 ![](https://github.com/rgunam/DAQ/blob/master/img/PWM_config.png)
 
+
+
 ### 4) Agregar terminales al componente
 Dado que el bloque PWM posee ciertas terminales que permiten su correcto funcionamiento, es necesario conectar algunos otros componentes.
 En el catálogo de componentes, expandir `Digital - Logic`, coloque un componente `Logic Low '0'` en el esquemático, y conéctelo  en la terminal `kill` del bloque PWM. Conecte otro `Logic Low '0'` en la terminal de `reset`.
@@ -106,3 +108,7 @@ Físicamente, hay dos señales PWM involucradas en el problema, y una operación
 
 Hint: Es necesario emplear 2 bloques PWM, operando a la misma frecuencia pero con ciclos de trabajo ligeramente distintos.
 
+### Formato de Entrega: 
+Grabar un video-tutorial de la programación y del funcionamiento de la aplicación. Subirlo el video a la nube y enviar el link a rramirezc@iingen.unam y naser.qureshi@icat.unam.mx
+
+Fecha: Jueves 26 de marzo de 2020.
