@@ -18,3 +18,7 @@ Dado que el bloque PWM posee ciertas terminales que permiten su correcto funcion
 En el catálogo de componentes, expandir `Digital - Logic`, coloque un componente `Logic Low '0'` en el esquemático, y conéctelo  en la terminal `kill` del bloque PWM. Conecte otro `Logic Low '0'` en la terminal de `reset`.
 
 ![](https://github.com/rgunam/DAQ/blob/master/img/term_PWM.png)
+
+_Para interconectar bloques en el esquemático use la herramienta `Wire Tool`_. Sí el cable de unión es de color verde, significa que la señal es digital.
+
+![](https://github.com/rgunam/DAQ/blob/master/img/wire.png)
