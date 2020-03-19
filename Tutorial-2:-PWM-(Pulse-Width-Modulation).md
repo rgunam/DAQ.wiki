@@ -90,3 +90,8 @@ Finalmente, construye nuevamente el proyecto para que los cambios surtan efecto 
 ## OBSERVACIONES
 Similar al ejemplo Hola Mundo! del Tutorial 1, la señal PWM que acabamos de generar mantiene encendido el LED por un determinado tiempo y apagado en otro instante. Particularmente, en este caso la señal PWM tiene un 50% del ciclo de trabajo, es decir, del periodo T de la señal, 0.5*T está encendido y 0.5*T está apagado.
 
+
+***
+# ACTIVIDAD PARA ENTREGAR
+
+Realice una aplicación en el PSoC 5 que, mediante señales PWM, controle la intensidad lúminica del LED de la tarjeta de desarrollo. El control de intensidad debe ser **gradual** (comenzando desde estar totalmente apagado hasta llegar a su brillo máximo), y repetirse infinitamente.
