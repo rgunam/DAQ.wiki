@@ -8,7 +8,13 @@ En este caso se recomienda nombrar al Workspace como PWM.
 Abrir el archivo `TopDesign.cysch` y colocar el componente `PWM`, ubicada en `Digital` y en el submenú `Functions`.
 ![](https://github.com/rgunam/DAQ/blob/master/img/PWM.png)
 
-### 3) Configurar dispositivo
+### 3) Configurar componente
 Doble click sobre el componente PWM para abrir la ventana de configuración. Cambie la opción `Implementation` a `Fixed Function`, y haga clikc en `OK`.
 
 ![](https://github.com/rgunam/DAQ/blob/master/img/PWM_config.png)
+
+### 4) Agregar terminales al componente
+Dado que el bloque PWM posee ciertas terminales que permiten su correcto funcionamiento, es necesario conectar algunos otros componentes.
+En el catálogo de componentes, expandir `Digital - Logic`, coloque un componente `Logic Low '0'` en el esquemático, y conéctelo  en la terminal `kill` del bloque PWM. Conecte otro `Logic Low '0'` en la terminal de `reset`.
+
+![](https://github.com/rgunam/DAQ/blob/master/img/term_PWM.png)
