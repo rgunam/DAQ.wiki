@@ -2,7 +2,7 @@
 
 Este proyecto tiene como objetivo generar una señal cuadrada modulada en ancho de pulso.
 ### 1) Crear un nuevo proyecto siguiendo las instrucciones del Tutorial 1. 
-En este caso se recomienda nombrar al Workspace como PWM.
+En este caso se recomienda nombrar al Workspace y al Project como PWM.
 
 ### 2) Colocar componentes
 Abrir el archivo `TopDesign.cysch` y colocar el componente `PWM`, ubicada en `Digital` y en el submenú `Functions`.
@@ -35,6 +35,24 @@ Haga doble click sobre el componente `Clock` que acaba de agregar para abrir la 
 ![](https://github.com/rgunam/DAQ/blob/master/img/pwm_freq.png)
 
 ### 6) Agregar terminal de salida
-Finalmente, agregue y conecte un `Digital Output Pin` on la terminal `pwm` del bloque PWM.
+Finalmente, agregue y conecte un `Digital Output Pin` on la terminal `pwm` del bloque PWM. No es necesario abrir la ventana de configuración para este componente.
 
 ![](https://github.com/rgunam/DAQ/blob/master/img/PWM_terminal.png)
+
+
+### 7) Asignación de pines
+
+Antes de construir el proyecto, es necesario indicar cual pin será usado para la señal PWM. Nuevamente usaremos el **pin** 1 del puerto 2**, (P2[1]). Entonces, es necesario hacer dicha asignación:
+
+* Doble clic en el ícono `Pins` en la barra del lado izquierdo, justo debajo de `Design Wide Resources`. 
+
+* Aparecerá una ventana con el gráfico del chip PSoC y la distribución de terminales
+
+* Del lado derecho del gráfico, frente a la palabra `Pin_1`, seleccione P2[1] de la lista en el menú `Port`.
+
+### 8) Generar el código fuente del componente
+Es momento de construir el proyecto para generar el código fuente API para el componente. 
+
+*Del menú `Build`, seleccionar `Build PWM`.
+
+*Sí no hubo errores, deberá aparecer la leyenda `Build succeed` en la ventana inferior de salida (Output).+
