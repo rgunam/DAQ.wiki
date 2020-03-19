@@ -1,6 +1,8 @@
 ## Manejo de puertos digitales y generación de señal PWM
 
 Este proyecto tiene como objetivo generar una señal cuadrada modulada en ancho de pulso.
+La referencia completa del componente PWM esta [AQUÍ](https://www.cypress.com/file/184296/download)
+
 ### 1) Crear un nuevo proyecto siguiendo las instrucciones del Tutorial 1. 
 En este caso se recomienda nombrar al Workspace y al Project como PWM.
 
@@ -62,7 +64,8 @@ Es momento de construir el proyecto para generar el código fuente API para el c
 
 Abrir `main.c` haciendo doble click sobre el archivo, ubicado en la carpeta `Source Files`.
 
-En este ejemplo, el funcionamiento del programa es correr indefinidamente (_loop_ infinito) un programa que enciende y apague un LED durante un tiempo específico. El código es el siguiente
+Añada la siguiente función `PWM_1_Start();` dentro de la función `main()`. El código debe ser el siguiente
+
 ```c
 #include "project.h"
  
@@ -80,3 +83,6 @@ int main(void)
  
 /* [] END OF FILE */
 ```
+
+### 10) Programación de la tarjeta
+Finalmente, construye nuevamente el proyecto para que los cambios surtan efecto y descarga el programa a la tarjeta de acuerdo con el Tutorial 1.
