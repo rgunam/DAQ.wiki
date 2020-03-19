@@ -33,3 +33,8 @@ Para ello, en Component Catalog, expanda la carpeta `System folder`, coloque el 
 Haga doble click sobre el componente `Clock` que acaba de agregar para abrir la ventana de configuración. Cambie el valor de frecuencia a Hz y de click en `Ok`
 
 ![](https://github.com/rgunam/DAQ/blob/master/img/pwm_freq.png)
+
+### 6) Agregar terminal de salida
+Finalmente, agregue y conecte un `Digital Output Pin` on la terminal `pwm` del bloque PWM.
+
+![](https://github.com/rgunam/DAQ/blob/master/img/PWM_terminal.png)
