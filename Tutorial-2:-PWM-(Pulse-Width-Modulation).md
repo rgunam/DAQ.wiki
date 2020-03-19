@@ -26,6 +26,10 @@ _Para interconectar bloques en el esquemático use la herramienta `Wire Tool`_. 
 ### 5) Señal de reloj
 Todo procesador y sus periféricos asociados deben estar sincronizados con una señal de reloj. Para el bloque PWM es necesario agregar un reloj que determine la frecuencia de la señal que será generada. 
 
-Para ello, en Component Catalog, expanda la carpeta `System folder`, y coloque el componente `Clock` en su diseño, y conectelo a la terminal `clock ` en el bloque PWM.
+Para ello, en Component Catalog, expanda la carpeta `System folder`, coloque el componente `Clock` en su diseño, y conectelo a la terminal `Clock` en el bloque PWM.
 
 ![](https://github.com/rgunam/DAQ/blob/master/img/clk_pwm.png)
+
+Haga doble click sobre el componente `Clock` que acaba de agregar para abrir la ventana de configuración. Cambie el valor de frecuencia a Hz y de click en `Ok`
+
+![](https://github.com/rgunam/DAQ/blob/master/img/pwm_freq.png)
