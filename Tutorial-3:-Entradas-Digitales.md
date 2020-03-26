@@ -13,6 +13,8 @@ En este caso se recomienda nombrar al Workspace y al Project como Entrada_Digita
 
 a) Entrada Digital (`Ports and Pins -> Digital Input`)
 Configurar el componente `Digital Input` como se muestra
+_Nota: Verifica muy bien que casillas y opciones están seleccionadas_
+
 ![](https://github.com/rgunam/DAQ/blob/master/img/pin_switch.png)
 
 ### 3) Configurar componente
