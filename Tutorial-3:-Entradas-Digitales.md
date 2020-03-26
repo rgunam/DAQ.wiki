@@ -10,8 +10,10 @@ Este proyecto tiene como objetivo conocer el funcionamiento de las entradas digi
 En este caso se recomienda nombrar al Workspace y al Project como Entrada_Digital.
 
 ### 2) Colocar componentes
-Abrir el archivo `TopDesign.cysch` y los siguientes component
-![](https://github.com/rgunam/DAQ/blob/master/img/PWM.png)
+
+a) Entrada Digital (`Ports and Pins -> Digital Input`)
+Configurar el componente `Digital Input` como se muestra
+![](https://github.com/rgunam/DAQ/blob/master/img/pin_switch.png)
 
 ### 3) Configurar componente
 Doble click sobre el componente PWM para abrir la ventana de configuración. Cambie la opción `Implementation` a `Fixed Function`, y haga clikc en `OK`.
