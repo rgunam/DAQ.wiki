@@ -6,23 +6,40 @@ Este proyecto tiene como objetivo conocer el funcionamiento de las entradas digi
 ***
 ## PARTE 1 
 
+Se muestra una aplicación en la cual se lee el estado del BOTÓN de la tarjeta PSOC 5LP y su estado se refleja en el LED de la misma tarjeta.
+
+
 ### 1) Crear un nuevo proyecto siguiendo las instrucciones del Tutorial 1. 
 En este caso se recomienda nombrar al Workspace y al Project como Entrada_Digital.
 
 ### 2) Colocar componentes
 
 a) Entrada Digital (`Ports and Pins -> Digital Input`)
+
 Configurar el componente `Digital Input` como se muestra
-_Nota: Verifica muy bien que casillas y opciones están seleccionadas_
 
 ![](https://github.com/rgunam/DAQ/blob/master/img/pin_switch.png)
 
-### 3) Configurar componente
-Doble click sobre el componente PWM para abrir la ventana de configuración. Cambie la opción `Implementation` a `Fixed Function`, y haga clikc en `OK`.
+_Nota: Verifica muy bien que casillas y opciones están seleccionadas_
 
-![](https://github.com/rgunam/DAQ/blob/master/img/PWM_config.png)
+b) Salida Digital (`Ports and Pins -> Digital Output`)
 
+Configurar el componente `Digital Input` como se muestra
 
+![](https://github.com/rgunam/DAQ/blob/master/img/out_led.png)
+
+### 3) Añadir componentes fuera del chip (_Off-chip_)
+Este paso es algo diferente a lo que previamente hemos estudiado. La versatilidad del PSoC nos permite no solo diseñar y  configurar al chip, además podemos agregar componentes que se encuentran físicamente en la tarjeta de desarrollo, fuera del circuito integrado (Target). 
+
+En esta aplicación requeriremos utilizar:
+ - Como entrada => PUSH BUTTON (User Switch SW1) de la tarjeta.
+ - Como salida  => LED azul de (User Led) la tarjeta.
+
+![](https://github.com/rgunam/DAQ/blob/master/img/psoc5lp.png)
+
+Para agregar dichos componentes, es necesario seleccionar la pestaña `Off-Chip` en el menú de `Component catalog` ubicado en la extremo derecho de la pantalla del PSoC creator.
+ 
+![](https://github.com/rgunam/DAQ/blob/master/img/off-chip.PNG)
 
 ### 4) Agregar terminales al componente
 Dado que el bloque PWM posee ciertas terminales que permiten su correcto funcionamiento, es necesario conectar algunos otros componentes.
