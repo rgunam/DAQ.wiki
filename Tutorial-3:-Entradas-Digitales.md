@@ -71,37 +71,16 @@ _Para interconectar bloques en el esquemático use la herramienta `Wire Tool`_. 
 
 ![](https://github.com/rgunam/DAQ/blob/master/img/wire.png)
 
-### 5) Señal de reloj
-Todo procesador y sus periféricos asociados deben estar sincronizados con una señal de reloj. Para el bloque PWM es necesario agregar un reloj que determine la frecuencia de la señal que será generada. 
-
-Para ello, en Component Catalog, expanda la carpeta `System folder`, coloque el componente `Clock` en su diseño, y conectelo a la terminal `Clock` en el bloque PWM.
-
-![](https://github.com/rgunam/DAQ/blob/master/img/button_led_sch.png)
-
-Haga doble click sobre el componente `Clock` que acaba de agregar para abrir la ventana de configuración. Cambie el valor de frecuencia a Hz y de click en `Ok`
-
-![](https://github.com/rgunam/DAQ/blob/master/img/pwm_freq.png)
-
-### 6) Agregar terminal de salida
-Finalmente, agregue y conecte un `Digital Output Pin` on la terminal `pwm` del bloque PWM. No es necesario abrir la ventana de configuración para este componente.
-
-![](https://github.com/rgunam/DAQ/blob/master/img/PWM_terminal.png)
 
 
-### 7) Asignación de pines
+### 5) Asignación de pines
+LED: **pin** 1 del puerto 2**, (P2[1]).
 
-Antes de construir el proyecto, es necesario indicar cual pin será usado para la señal PWM. Nuevamente usaremos el **pin** 1 del puerto 2**, (P2[1]). Entonces, es necesario hacer dicha asignación:
+BUTTON: **pin** 2 del puerto 2**, (P2[2]).
 
-* Doble clic en el ícono `Pins` en la barra del lado izquierdo, justo debajo de `Design Wide Resources`. 
-
-* Aparecerá una ventana con el gráfico del chip PSoC y la distribución de terminales
-
-* Del lado derecho del gráfico, frente a la palabra `Pin_1`, seleccione P2[1] de la lista en el menú `Port`.
 
 ### 8) Generar el código fuente del componente
 Es momento de construir el proyecto para generar el código fuente API para el componente. 
-
-*Del menú `Build`, seleccionar `Build PWM`.
 
 *Sí no hubo errores, deberá aparecer la leyenda `Build succeed` en la ventana inferior de salida (Output).
 
