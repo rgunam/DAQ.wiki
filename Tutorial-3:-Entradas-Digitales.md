@@ -65,7 +65,7 @@ Incluye en el esquemático un resistor del menú `Off-Chip -> Passive -> Resisto
 ### 4) Conexión de los componentes.
 Una vez que todos los componentes están en el esquemático, es necesario interconectarlos. Al final debes tener una configuración similar a la siguiente.
 
-![](https://github.com/rgunam/DAQ/blob/master/img/button_led_sch.png)
+![](https://github.com/rgunam/DAQ/blob/master/img/button_led_sch.PNG)
 
 _Para interconectar bloques en el esquemático use la herramienta `Wire Tool`_. Sí el cable de unión es de color verde, significa que la señal es digital. Sí la línea es punteada, significa señal física.
 
