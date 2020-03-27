@@ -22,11 +22,15 @@ Configurar el componente `Digital Input` como se muestra
 
 _Nota: Verifica muy bien que casillas y opciones están seleccionadas_
 
+**Investiga a que se refiere el termino PULL-UP RESISTOR**
+
 b) Salida Digital (`Ports and Pins -> Digital Output`)
 
-Configurar el componente `Digital Input` como se muestra
+Configurar el componente `Digital Output` como se muestra
 
 ![](https://github.com/rgunam/DAQ/blob/master/img/out_led.png)
+
+_Nota: Verifica muy bien que casillas y opciones están seleccionadas_
 
 ### 3) Añadir componentes fuera del chip (_Off-chip_)
 Este paso es algo diferente a lo que previamente hemos estudiado. La versatilidad del PSoC nos permite no solo diseñar y  configurar al chip, además podemos agregar componentes que se encuentran físicamente en la tarjeta de desarrollo, fuera del circuito integrado (Target). 
@@ -41,13 +45,29 @@ Para agregar dichos componentes, es necesario seleccionar la pestaña `Off-Chip`
  
 ![](https://github.com/rgunam/DAQ/blob/master/img/off-chip.PNG)
 
-### 4) Agregar terminales al componente
-Dado que el bloque PWM posee ciertas terminales que permiten su correcto funcionamiento, es necesario conectar algunos otros componentes.
-En el catálogo de componentes, expandir `Digital - Logic`, coloque un componente `Logic Low '0'` en el esquemático, y conéctelo  en la terminal `kill` del bloque PWM. Conecte otro `Logic Low '0'` en la terminal de `reset`.
+Como verás, en este catálogo puedes encontrar una gran variedad de dispositivos electromecánicos para desarrollar aplicaciones en el PSoC.
 
-![](https://github.com/rgunam/DAQ/blob/master/img/term_PWM.png)
+* **Agregando el PUSH BUTTON**
+Incluye en el esquemático un botón (SPST - _Single Pole Single Throw_: Un polo un tiro) del menú `Off-Chip -> Electro-Mechanical -> Switch (SPST)`.
 
-_Para interconectar bloques en el esquemático use la herramienta `Wire Tool`_. Sí el cable de unión es de color verde, significa que la señal es digital.
+* **Agregando el LED**
+Incluye en el esquemático un LED del menú `Off-Chip -> Diodes -> LED`.
+
+Además, dado que estamos creando un circuito eléctrico físico, debemos agrega una señal de tierra eléctrica (GND) y un resistor al LED.
+ 
+* **Agregando la señal de tierra**
+Incluye en el esquemático tierra eléctrica del menú `Off-Chip -> Power -> Ground`.
+
+* **Agregando un resistor**
+Incluye en el esquemático un resistor del menú `Off-Chip -> Passive -> Resistor`.
+
+
+### 4) Conexión de los componentes.
+Una vez que todos los componentes están en el esquemático, es necesario interconectarlos. Al final debes tener una configuración similar a la siguiente.
+
+![](https://github.com/rgunam/DAQ/blob/master/img/button_led_sch.png)
+
+_Para interconectar bloques en el esquemático use la herramienta `Wire Tool`_. Sí el cable de unión es de color verde, significa que la señal es digital. Sí la línea es punteada, significa señal física.
 
 ![](https://github.com/rgunam/DAQ/blob/master/img/wire.png)
 
@@ -56,7 +76,7 @@ Todo procesador y sus periféricos asociados deben estar sincronizados con una s
 
 Para ello, en Component Catalog, expanda la carpeta `System folder`, coloque el componente `Clock` en su diseño, y conectelo a la terminal `Clock` en el bloque PWM.
 
-![](https://github.com/rgunam/DAQ/blob/master/img/clk_pwm.png)
+![](https://github.com/rgunam/DAQ/blob/master/img/button_led_sch.png)
 
 Haga doble click sobre el componente `Clock` que acaba de agregar para abrir la ventana de configuración. Cambie el valor de frecuencia a Hz y de click en `Ok`
 
