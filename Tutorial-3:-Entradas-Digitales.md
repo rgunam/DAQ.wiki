@@ -69,9 +69,6 @@ Una vez que todos los componentes están en el esquemático, es necesario interc
 
 _Para interconectar bloques en el esquemático use la herramienta `Wire Tool`_. Sí el cable de unión es de color verde, significa que la señal es digital. Sí la línea es punteada, significa señal física.
 
-![](https://github.com/rgunam/DAQ/blob/master/img/wire.png)
-
-
 
 ### 5) Asignación de pines
 LED: **pin** 1 del puerto 2**, (P2[1]).
@@ -79,7 +76,7 @@ LED: **pin** 1 del puerto 2**, (P2[1]).
 BUTTON: **pin** 2 del puerto 2**, (P2[2]).
 
 
-### 8) Generar el código fuente del componente
+### 6) Generar la aplicación
 Es momento de construir el proyecto para generar el código fuente API para el componente. 
 
 *Sí no hubo errores, deberá aparecer la leyenda `Build succeed` en la ventana inferior de salida (Output).
@@ -87,9 +84,9 @@ Es momento de construir el proyecto para generar el código fuente API para el c
 
 ### 9) Escritura del código
 
-Abrir `main.c` haciendo doble click sobre el archivo, ubicado en la carpeta `Source Files`.
+Abrir el archivo `main.c` haciendo doble click sobre el archivo, ubicado en la carpeta `Source Files`.
 
-Añada la siguiente función `PWM_1_Start();` dentro de la función `main()`. El código debe ser el siguiente
+El código debe ser el siguiente
 
 ```c
 #include "project.h"
@@ -107,7 +104,7 @@ int main(void)
     for(;;)
     {
         // Por default el switch se acriva con un nivel lógico bajo (0)
-                if (!Pin_1_SWITCH_Read())
+                if (!Pin_1_SWITCH_Read()) // ! indica una negación lógica
                     Pin_2_LED_Write(ON);
                     else 
                     Pin_2_LED_Write(OFF);
@@ -119,11 +116,18 @@ int main(void)
 
 ```
 
+Observaciones:
+
+a) Hemos añadido dos MACROS (`# define`) antes de la función `main`, con ellas podemos definir constantes que usaremos en nuestro programa.
+
+b) Tanto el LED como el botón tienen funciones creadas durante la construcción de la API. En este ejemplo usamos `Read` y `Write`. Para saber cuales otras funciones están disponibles puedes ir a la carpeta de cada componente, en el submenú `Generated Source` en la barra del lado izquierdo.
+
+
 ### 10) Programación de la tarjeta
 Finalmente, construye nuevamente el proyecto para que los cambios surtan efecto y descarga el programa a la tarjeta de acuerdo con el Tutorial 1.
 
 ## OBSERVACIONES
-Similar al ejemplo Hola Mundo! del Tutorial 1, la señal PWM que acabamos de generar mantiene encendido el LED por un determinado tiempo y apagado en otro instante. Particularmente, en este caso la señal PWM tiene un 50% del ciclo de trabajo, es decir, del periodo T de la señal, 0.5*T está encendido y 0.5*T está apagado.
+En este ejemplo hemos desarrollado una aplicación capaz de leer el estado del botón de la tarjeta y mostrar su estado en el LED. Botón presionado -> LED encendio y viceversa.
 
 
 ***
