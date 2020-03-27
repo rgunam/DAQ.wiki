@@ -82,7 +82,7 @@ Es momento de construir el proyecto para generar el código fuente API para el c
 *Sí no hubo errores, deberá aparecer la leyenda `Build succeed` en la ventana inferior de salida (Output).
 
 
-### 9) Escritura del código
+### 7) Escritura del código
 
 Abrir el archivo `main.c` haciendo doble click sobre el archivo, ubicado en la carpeta `Source Files`.
 
@@ -123,7 +123,7 @@ a) Hemos añadido dos MACROS (`# define`) antes de la función `main`, con ellas
 b) Tanto el LED como el botón tienen funciones creadas durante la construcción de la API. En este ejemplo usamos `Read` y `Write`. Para saber cuales otras funciones están disponibles puedes ir a la carpeta de cada componente, en el submenú `Generated Source` en la barra del lado izquierdo.
 
 
-### 10) Programación de la tarjeta
+### 8) Programación de la tarjeta
 Finalmente, construye nuevamente el proyecto para que los cambios surtan efecto y descarga el programa a la tarjeta de acuerdo con el Tutorial 1.
 
 ## OBSERVACIONES
@@ -132,20 +132,10 @@ En este ejemplo hemos desarrollado una aplicación capaz de leer el estado del b
 
 ***
 # ACTIVIDAD PARA ENTREGAR
-1) Modifique la aplicación anterior para que la señal PWM tenga una frecuencia de 50 kHz.
-2) Modifique el ciclo de trabajo de señal al 25 y al 75%.
-
-¿Que efectos se observan ?
-
-
-3) Realice una aplicación en el PSoC 5 que, mediante señales PWM, controle la intensidad luminosa del LED de la tarjeta de desarrollo. El control de intensidad debe ser **gradual** (comenzando desde estar totalmente apagado hasta llegar a su brillo máximo), y repetirse infinitamente.
-Físicamente, hay dos señales PWM involucradas en el problema, y una operación lógica entre ambas 
-
-![](https://github.com/rgunam/DAQ/blob/master/img/app_pwm_led.PNG)
-
-Hint: Es necesario emplear 2 bloques PWM, operando a la misma frecuencia pero con ciclos de trabajo ligeramente distintos.
+Modifique la aplicación anterior para que el botón controle la intensidad luminosa del LED. En estado inicial, el LED debe estar totalmente apagado, sí se presiona el botón, el LED encenderá ligeramente más, y así sucesivamente hasta llegar a su máximo brillo, para nuevamente apagarse. 
+Considere 8 niveles de intensidad del LED.
 
 ### Formato de Entrega: 
 Grabar un video-tutorial de la programación y del funcionamiento de la aplicación. Subirlo el video a la nube y enviar el link a rramirezc@iingen.unam y naser.qureshi@icat.unam.mx
 
-Fecha: Jueves 26 de marzo de 2020.
+Fecha: Jueves 2 de abril de 2020.
