@@ -14,3 +14,7 @@ El objetivo es construir una aplicación usando el PSoC 5LP para implementar un 
 Colocar en el esquemático de nuestro proyecto el bloque UART[v2.50], ubicado en `Component Catalog -> Communications -> UART[V2.50]`.
 
 ![](https://github.com/rgunam/DAQ/blob/master/img/uart_block.PNG)
+
+Para configurar el módulo UART, hacemos doble click sobre el seleccionando. La configuración debe realizar en la pesaña `Configure` como se muestra a continuación
+
+![](https://github.com/rgunam/DAQ/blob/master/img/uart_config.png)
