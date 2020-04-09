@@ -6,3 +6,10 @@ Hasta el momento, hemos aprendido como manejar entradas/salidas del PSoC emplean
 ***
 ## PARTE 1 - Hola mundo UART
 El objetivo es construir una aplicación usando el PSoC 5LP para implementar un módulo UART que sea capaz de establecer comunicación bidireccional con nuestra computadora.
+
+# 1) Creación del esquemático
+
+**Módulo UART**
+
+Colocar en el esquemático de nuestro proyecto el bloque UART[v2.50], ubicado en `Component Catalog -> Communications -> UART[V2.50]`.
+
