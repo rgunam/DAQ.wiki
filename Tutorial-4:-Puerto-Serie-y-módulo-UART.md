@@ -63,7 +63,7 @@ Es momento de construir el proyecto para generar el código fuente API para el c
 ## 4) Escritura del código
 Abrir el archivo main.c haciendo doble click sobre el archivo, ubicado en la carpeta Source Files.
 
-Lo que deseamos hacer es enviar del PSoC a la PC la frase **"Hola PC soy PSoC"** y desde la PC al presionar la tecla 'E' el LED deberá encender, mientras que al presionar la letra 'A' el LED de deberá apagarse.
+Lo que deseamos enviar un dato de la PC  al PSOC y que éste responda. Al presionar la tecla 'E' el LED deberá encender y el PSoC enviará la frase **"Hola PC soy PSoC: LED ENCENDIDO"**, mientras que al presionar la letra 'A' el LED de deberá apagarse y la frase a enviar será **"Hola PC soy PSoC: LED APAGADO"**.
 
 Inlcuímos bibliotecas y algunas MACROS para definir estados
 ```C
@@ -97,7 +97,7 @@ int main(void)
     
     for(;;)
     {
-        ch = UART_1_GetChar();
+        ch = UART_1_GetChar(); /*Guardamos el dato que se ha recibido desde la PC en la variable ch*/
         
             switch(ch){
                  case 0:
@@ -105,15 +105,21 @@ int main(void)
                 break;
                 
                 case 'E':
-                Pin_2_LED_Write(ON);
-                sprintf(transmitBuffer, "Hola PC soy PSoC: LED ENCENDIDO.\r\n");
-                UART_1_PutString(transmitBuffer);
+                // Caso cuando llego desde la PC la letra 'E'
+                Pin_2_LED_Write(ON); /*ENCENDEMOS EL LED*/
+                sprintf(transmitBuffer, "Hola PC soy PSoC: LED ENCENDIDO.\r\n"); //Crea la cadena de caracteres con la 
+                                                                                 //frase que se enviará, guardándola en 
+                                                                                 //la variable transmitBuffer
+                UART_1_PutString(transmitBuffer); /*Envía la variable transmitBuffer*/
                 break;
                 
                 case 'A':
-                Pin_2_LED_Write(OFF);
-                sprintf(transmitBuffer, "Hola PC soy PSoC: LED APAGADO\r\n");
-                UART_1_PutString(transmitBuffer);
+                // Caso cuando llego desde la PC la letra 'A'
+                Pin_2_LED_Write(OFF); /*APAGAMOS EL LED*/
+                sprintf(transmitBuffer, "Hola PC soy PSoC: LED APAGADO\r\n");//Crea la cadena de caracteres con la 
+                                                                             //frase que se enviará, guardándola en 
+                                                                             //la variable transmitBuffer
+                UART_1_PutString(transmitBuffer);/*Envía la variable transmitBuffer*/
                 break;
             }
     }
