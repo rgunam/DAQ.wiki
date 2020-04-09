@@ -33,11 +33,10 @@ En donde:
 
 ** Flow control **: El flujo de control es una señal que permite controlar de forma robusta la comunicación. En este caso no deseamos tener a dicha señal.
 
-**b) Botón de la tarjeta**
+**b) LED de la tarjeta**
 
-Colocar en el esquemático de nuestro proyecto un PUSH BUTTON como en el caso del Tutorial 3 (verifica muy bien la configuración y las conexiones con tierra).
+Colocar en el esquemático de nuestro proyecto un LED como en el caso del Tutorial 3 (verifica muy bien la configuración, la resistencia y las conexiones con tierra).
 
-![](https://github.com/rgunam/DAQ/blob/master/img/switch.PNG)
 
 
 ## 2) Asignación de Términales
@@ -51,12 +50,30 @@ Tx_1 = 12[7] Pin 7 del puerto 12
 **IMPORTANTE**: Estos dos pines además, está conectados al circuito integrado cerca del conector USB que empleamos para conectar nuestra tarjeta a la computadora. Dicho circuito es el encargado de realizar un "puente" entre nuestro PSoC y la PC para adaptar los niveles físicos y lógicos al estándar RS-232.
 
 
-**b) Botón de la tarjeta**
+**b) LED de la tarjeta**
 
-BUTTON: 2[2] Pin 2 del puerto 2
+LED: 2[1] Pin 2 del puerto 2
 
 
 ## 3) Generar la aplicación
 Es momento de construir el proyecto para generar el código fuente API para el componente.
 
 *Sí no hubo errores, deberá aparecer la leyenda Build succeed en la ventana inferior de salida (Output).
+
+## 4) Escritura del código
+Abrir el archivo main.c haciendo doble click sobre el archivo, ubicado en la carpeta Source Files.
+
+Lo que deseamos hacer es enviar del PSoC a la PC la frase **"Hola PC soy PSoC 5LP"** y desde la PC al presionar la tecla 'E' el LED deberá encender, mientras que al presionar la letra 'A' el LED de deberá apagarse.
+
+Inlcuímos bibliotecas y algunas MACROS para definir estados
+```C
+#include <project.h>
+#include "stdio.h"
+
+// Project Defines.
+#define FALSE  0
+#define TRUE   1
+#define OFF    0
+#define ON     1
+#define TRANSMIT_BUFFER_SIZE  256
+```
