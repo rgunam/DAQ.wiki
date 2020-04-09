@@ -126,3 +126,4 @@ int main(void)
 }
 
 ```
+Es importante observar que las funciones asociadas al envío y recepción `UART_1_PutString` y `UART_1_GetChar()` se encuentras en los códigos de encabezado creados al generar la aplicación.
