@@ -9,7 +9,7 @@ El objetivo es construir una aplicación usando el PSoC 5LP para implementar un 
 
 # 1) Creación del esquemático
 
-**Módulo UART**
+**a) Módulo UART**
 
 Colocar en el esquemático de nuestro proyecto el bloque UART[v2.50], ubicado en `Component Catalog -> Communications -> UART[V2.50]`.
 
@@ -33,6 +33,6 @@ En donde:
 
 ** Flow control **: El flujo de control es una señal que permite controlar de forma robusta la comunicación. En este caso no deseamos tener a dicha señal.
 
-**Botón de la tarjeta**
+**b) Botón de la tarjeta**
 
-Colocar en el esquemático de nuestro proyecto un PUSH BUTTON como en el caso del Tutorial 3.
+Colocar en el esquemático de nuestro proyecto un PUSH BUTTON como en el caso del Tutorial 3 (verifica muy bien la configuración y las conexiones con tierra).
