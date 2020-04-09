@@ -18,3 +18,18 @@ Colocar en el esquemático de nuestro proyecto el bloque UART[v2.50], ubicado en
 Para configurar el módulo UART, hacemos doble click sobre el seleccionando. La configuración debe realizar en la pesaña `Configure` como se muestra a continuación
 
 ![](https://github.com/rgunam/DAQ/blob/master/img/config_UART.png)
+
+En donde:
+
+**FULL UART (Tx+Rx)**: Indica que deseamos que el módulo UART funcione en modo _full duplex_, para que la comunicación sea bidireccional (Tx: transmisión y Rx: Recepción).
+
+**Bits per second**: Es la velocidad de transmisión dada en bits por segundo, en nuestro caso deseamos una velocidad de 115200 aunque esta depende de nuestra aplicación.
+
+** Data bits **: Es el número de bits que representan a cada dato que se envía, dado que SIEMPRE trabajamos en código ASCII, lo natural es trabajar con 8 bits.
+
+** Parity type **: La paridad (_parity_) es un método de detección de errores y nuestro caso no deseamos utilizarla.
+
+** Stop bits **: El bit de paro indica cuando la transmisión de un dato ha finalizado, y es propio del protocolo RS-232 por lo que debemos indicar que solo un bit indica el fin de la transmisión.
+
+** Flow control **: El flujo de control es una señal que permite controlar de forma robusta la comunicación. En este caso no deseamos tener a dicha señal.
+
