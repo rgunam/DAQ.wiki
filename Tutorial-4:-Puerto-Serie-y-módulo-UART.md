@@ -45,6 +45,7 @@ Colocar en el esquemático de nuestro proyecto un LED como en el caso del Tutori
 Como podemos apreciar en el esquemático, el bloque UART_01 tiene dos terminales conectadas por default Rx_1 y Tx_1. Ésto nos indica que física estas terminales están conectadas al circuito integrado del PSoC. Para ello debemos de asignarlas y según podemos observar en la parte inferior de la tarjeta PSoC 5LP,
 
 Rx_1 = 12[6] Pin 6 del puerto 12
+
 Tx_1 = 12[7] Pin 7 del puerto 12
 
 **IMPORTANTE**: Estos dos pines además, está conectados al circuito integrado cerca del conector USB que empleamos para conectar nuestra tarjeta a la computadora. Dicho circuito es el encargado de realizar un "puente" entre nuestro PSoC y la PC para adaptar los niveles físicos y lógicos al estándar RS-232.
