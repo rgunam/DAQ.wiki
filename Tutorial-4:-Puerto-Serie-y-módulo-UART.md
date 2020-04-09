@@ -124,12 +124,12 @@ int main(void)
             }
     }
 }
-
+```
 ## 5) Programación de la tarjeta
 
 ## 6) Software para comunicación
 Para poder enviar los datos de la PC al PSoC y visualizar los datos enviados por éste en nuestro monitor, debemos hacer uso de un software conocido como Terminal o Monitor Serial. Existen diversos programas de código abierto como PuTTy, Termite, Terminal, y el mismo IDE de Arduino. 
 En cualquier caso es importante seleccionar el puerto COM que el sistema operativo asigno a nuestra tarjeta y establecer la velocidad de transmisión en 115200.
 
-```
+
 Es importante observar que las funciones asociadas al envío y recepción `UART_1_PutString` y `UART_1_GetChar()` se encuentras en los códigos de encabezado creados al generar la aplicación.
