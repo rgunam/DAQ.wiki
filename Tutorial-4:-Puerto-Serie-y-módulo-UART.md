@@ -36,3 +36,5 @@ En donde:
 **b) Botón de la tarjeta**
 
 Colocar en el esquemático de nuestro proyecto un PUSH BUTTON como en el caso del Tutorial 3 (verifica muy bien la configuración y las conexiones con tierra).
+
+![](https://github.com/rgunam/DAQ/blob/master/img/switch.PNG)
