@@ -17,4 +17,4 @@ Colocar en el esquemático de nuestro proyecto el bloque UART[v2.50], ubicado en
 
 Para configurar el módulo UART, hacemos doble click sobre el seleccionando. La configuración debe realizar en la pesaña `Configure` como se muestra a continuación
 
-![](https://github.com/rgunam/DAQ/blob/master/img/config_uart.png)
+![](https://github.com/rgunam/DAQ/blob/master/img/config_UART.png)
