@@ -7,7 +7,7 @@ Hasta el momento, hemos aprendido como manejar entradas/salidas del PSoC emplean
 ## PARTE 1 - Hola mundo UART
 El objetivo es construir una aplicación usando el PSoC 5LP para implementar un módulo UART que sea capaz de establecer comunicación bidireccional con nuestra computadora.
 
-# 1) Creación del esquemático
+## 1) Creación del esquemático
 
 **a) Módulo UART**
 
@@ -40,7 +40,7 @@ Colocar en el esquemático de nuestro proyecto un PUSH BUTTON como en el caso de
 ![](https://github.com/rgunam/DAQ/blob/master/img/switch.PNG)
 
 
-# 2) Asignación de Términales
+## 2) Asignación de Términales
 **a) Módulo UART**
 
 Como podemos apreciar en el esquemático, el bloque UART_01 tiene dos terminales conectadas por default Rx_1 y Tx_1. Ésto nos indica que física estas terminales están conectadas al circuito integrado del PSoC. Para ello debemos de asignarlas y según podemos observar en la parte inferior de la tarjeta PSoC 5LP,
@@ -53,4 +53,10 @@ Tx_1 = 12[7] Pin 7 del puerto 12
 
 **b) Botón de la tarjeta**
 
-BUTTON: pin 2 del puerto 2**, (P2[2]).
+BUTTON: 2[2] Pin 2 del puerto 2
+
+
+## 3) Generar la aplicación
+Es momento de construir el proyecto para generar el código fuente API para el componente.
+
+*Sí no hubo errores, deberá aparecer la leyenda Build succeed en la ventana inferior de salida (Output).
