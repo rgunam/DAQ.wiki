@@ -33,3 +33,6 @@ En donde:
 
 ** Flow control **: El flujo de control es una señal que permite controlar de forma robusta la comunicación. En este caso no deseamos tener a dicha señal.
 
+**Botón de la tarjeta**
+
+Colocar en el esquemático de nuestro proyecto un PUSH BUTTON como en el caso del Tutorial 3.
