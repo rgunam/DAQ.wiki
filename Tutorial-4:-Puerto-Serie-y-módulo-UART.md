@@ -63,17 +63,25 @@ Es momento de construir el proyecto para generar el código fuente API para el c
 ## 4) Escritura del código
 Abrir el archivo main.c haciendo doble click sobre el archivo, ubicado en la carpeta Source Files.
 
-Lo que deseamos hacer es enviar del PSoC a la PC la frase **"Hola PC soy PSoC 5LP"** y desde la PC al presionar la tecla 'E' el LED deberá encender, mientras que al presionar la letra 'A' el LED de deberá apagarse.
+Lo que deseamos hacer es enviar del PSoC a la PC la frase **"Hola PC soy PSoC"** y desde la PC al presionar la tecla 'E' el LED deberá encender, mientras que al presionar la letra 'A' el LED de deberá apagarse.
 
 Inlcuímos bibliotecas y algunas MACROS para definir estados
 ```C
 #include <project.h>
 #include "stdio.h"
 
-// Project Defines.
+// Definiciones
 #define FALSE  0
 #define TRUE   1
 #define OFF    0
 #define ON     1
 #define TRANSMIT_BUFFER_SIZE  256
+```
+
+Deifinimos variables globales 
+```C
+// Variables globales
+
+uint8 ch; /* Variable para almacenar el caracter recibido.*/
+char transmitBuffer[TRANSMIT_BUFFER_SIZE]; /*Buffer para almacenar la cadena a transmitir*/
 ```
