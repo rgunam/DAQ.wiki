@@ -135,3 +135,11 @@ Para poder enviar los datos de la PC al PSoC y visualizar los datos enviados por
 En cualquier caso es importante seleccionar el puerto COM que el sistema operativo asigno a nuestra tarjeta y establecer la velocidad de transmisión en 115200.
 
 
+***
+# ACTIVIDAD PARA ENTREGAR
+Modifique la aplicación anterior para que mediante el puerto serie y el módulo UART el usuario controle con las teclas de la PC la intensidad lumínica del LED en una escala de 0 a 9, en donde 0 representa al LED apagado (0% PWM) y 9 al máximo brillo (100% PWM) Además, el PSoC debe responder cada que una tecla es presionada con la frase: "PWM al x%", en donde x corresponde al porcentaje del ciclo de trabajo de la señal PWM que controla la intensidad de LED.
+
+### Formato de Entrega: 
+Grabar un video-tutorial de la programación y del funcionamiento de la aplicación. Subirlo el video a la nube y enviar el link a rramirezc@iingen.unam y naser.qureshi@icat.unam.mx
+
+Fecha: Jueves 16 de abril de 2020.
