@@ -5,11 +5,26 @@ Un convertidor analógico a digital es un circuito electrónico que transforma u
 ## Tipos de ADCS
 Existen diversas tecnologías electrónicas para implementar circuitos ADCs. Particularmente, el PSoC provee dos tipos de convertidores:
 
-* ADC de aproximaciones sucesivas (SAR :_Succesive Aproximation_)
+* ADC de aproximaciones sucesivas (SAR: _Succesive Aproximation_).
 * ADC Sigma-Delta.
 
 ### ADC de aproximaciones sucesivas (SAR)
+El convertidor SAR emplea un circuito convertidor digital a analógico (DAC) para aproximar la señal analógica de entrada que se desea digitalizar. La figura siguiente muestra la configuración de un ADC de aproximaciones sucesivas
 
+![](https://github.com/rgunam/DAQ/blob/master/img/SAR.png)
 
+El convertidor SAR funciona de la siguiente manera
+
+* El _Controller_ le indica al _DAC_ que genere un voltaje de salida.
+* La salida del _DAC_ es comparada con el voltaje de entrada _Vin_ usando un circuito comparador de voltaje. Éste nos indica sí la primera aproximación es muy cercana o muy lejana del valor deseado.
+* El _Controller_ entonces ajusta la salida del DAC para tratar de acercarse al valor deseado.
+* El flujo se repite (sucesivamente) hasta alcanzar el valor deseado de _Vin_.
+
+**Pros:**
+Bajo costo y fácil implementación.
+Buena resolución y relativamente alta velocidad de muestreo.
+
+**Contras:**
+Para alcanzar muy altas resoluciones la velocidad de muestreo disminuye.
 ***
 ## PARTE 1 - Hola mundo UART
