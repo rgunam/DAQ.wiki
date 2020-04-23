@@ -8,7 +8,7 @@ Existen diversas tecnologías electrónicas para implementar circuitos ADCs. Par
 * ADC de aproximaciones sucesivas (SAR :_Succesive Aproximation_)
 * ADC Sigma-Delta.
 
-# ADC de aproximaciones sucesivas (SAR)
+### ADC de aproximaciones sucesivas (SAR)
 
 
 ***
