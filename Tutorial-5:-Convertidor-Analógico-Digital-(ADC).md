@@ -11,7 +11,7 @@ Existen diversas tecnologías electrónicas para implementar circuitos ADCs. Par
 ### ADC de aproximaciones sucesivas (SAR)
 El convertidor SAR emplea un circuito convertidor digital a analógico (DAC) para aproximar la señal analógica de entrada que se desea digitalizar. La figura siguiente muestra la configuración de un ADC de aproximaciones sucesivas
 
-![](https://github.com/rgunam/DAQ/blob/master/img/SAR.png)
+![](https://github.com/rgunam/DAQ/blob/master/img/SAR.PNG)
 
 El convertidor SAR funciona de la siguiente manera
 
