@@ -26,5 +26,11 @@ Buena resolución y relativamente alta velocidad de muestreo.
 
 **Contras:**
 Para alcanzar muy altas resoluciones la velocidad de muestreo disminuye.
+
+### Convertidor Sigma-Delta
+El ADC Sigma-Delta se basa en un circuito modulador -un sistema de control retroalimentado que produce una señal de salida a partir de una señal de entrada- . La trayectoria de retroalimentación contiene un bloque integrador que integra (físicamente) la señal de salida para crea una señal de retroalimentación, también llamada señal estimada _x̂(t)_. Dicha señal es restada de la señal de original de entrada _x(t)_ para generar una señal de error _e(t)= x(t) - x̂(t)_. Esta última entra a un comparador de voltaje, el cual compara la señal de error con tierra (OV) y produce una señal de salida _y(t)_, la cual tiene un valor _V_ref_ o _-V_ref_
+
+
+
 ***
 ## PARTE 1 - Hola mundo UART
