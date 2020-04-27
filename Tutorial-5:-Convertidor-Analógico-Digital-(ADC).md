@@ -114,4 +114,16 @@ int main(void)
 ```
 ### 7) Circuito de lectura
 
-En este ejercicio es importante notar que debemos armar un circuito adicional a la tarjeta de desarrollo. Para ello, debemos emplear un potenciometro, en donde una de sus terminales de los extremos deberá estar conectada al pin `VDD` de la tarjeta, el otro extremo a `GND` de la tarjeta, y la terminal central del potenciometero conectada al pin `P3[1]` de la tarjeta.
+En este ejercicio es importante notar que debemos armar un circuito adicional a la tarjeta de desarrollo. Para ello, debemos emplear un potenciometro, en donde una de sus terminales de los extremos deberá estar conectada al pin `VDD` de la tarjeta, el otro extremo a `GND` de la tarjeta, y la terminal central del potenciometero conectada al pin `P3[2]` de la tarjeta.
+
+### 8) Progrmación de la tarjeta
+
+### 9) Prueba de la apliación
+
+Cuando el potenciométro este hasta el extremo donde  `VDD`  está conectado, el LED deberá encender y en caso contrario deberá estar apagado.
+
+## OBSERVACIONES RELEVANTES
+
+1. El convertidor SAR que empleamos está configurado con una resolución de 8 bits, lo que es equivalente al número decimal 255. Por tal motivo en el código, el caso verdadero se hace si el valor de `Pot_val` es mayor a 254. ¿Qué pasa si cambiamos la resolución del convertidor a 10 o 12 bits?
+
+2. El rango del ADC está configurado `Vssa to Vdda (Single Ended)`. ¿Qué pasa si lo cambiamos a `Vssa to 2.048 (Single Ended) 0 to Vref*2`?
