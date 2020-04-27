@@ -180,8 +180,8 @@ int main(void)
        ADC_IsEndConversion(ADC_WAIT_FOR_RESULT); // Espera a que la conversión haya finalizado
        Pot_val = ADC_GetResult16(); //Guarda el resultado de la conversión
        sprintf(transmitBuffer,"%d\r\n",Pot_val);  // Convierte de entero a cadena para poder enviar por UART
-       UART_1_PutString(transmitBuffer);
-       CyDelay(1000u);
+       UART_1_PutString(transmitBuffer); // Envia el buffer 
+       CyDelay(1000u); // Delay de 1 segundo para apreciar el resultado
     }
 }
 ```
