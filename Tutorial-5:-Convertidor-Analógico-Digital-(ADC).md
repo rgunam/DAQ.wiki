@@ -72,4 +72,43 @@ Como en los tutoriales anteriores crear en el PSoC creator un proyecto llamado `
 **3.3) SAR ADC**: Doble click, renombrar como `ADC`, en `Resolution (bits)` seleccionar 8, en `Conversion rate` poner 100000 muestras por segundo (SPS: _Samples Per Second_), el rango de entrada `Input range` será `Vssa to Vdda (Single Ended)` lo que indica que podemos leer voltaje entre 0 V y el voltaje de polarización del PSoC de tipo sencillo, y como `Voltage reference` establecer `Internal Vref`.
 
 ### 4) Unir componentes
+
 El esquemático deberá quedar como se muestra a continuación![](https://github.com/rgunam/DAQ/blob/master/img/ADC_sch.PNG)
+
+### 5) Crear aplicación
+
+Construir el proyecto.
+
+
+### 6) Escritura del código
+Editamos el archivo `main.c` con el siguiente código:
+
+```
+
+#include "project.h"
+
+int main(void)
+{
+    CyGlobalIntEnable; /* Enable global interrupts. */
+    ADC_Start(); //Inicia el convertidor SAR
+    
+    int16 Pot_val; //variable en donde almacenamos el
+                   // dato del ADC
+
+   
+    for(;;) // ciclo infinito
+    {
+       ADC_StartConvert(); // Inicia la conversión A/D
+       ADC_IsEndConversion(ADC_WAIT_FOR_RESULT); // Espera a que la conversión haya finalizado
+       Pot_val = ADC_GetResult16(); //Guarda el resultado de la conversión
+       
+       if(Pot_val> 254){   // Si el valor leído es 255 
+            LED_Write(1);  // enciende el LED
+        }
+        else{              // En caso contrario
+            LED_Write(0);  // apaga el LED
+        }    
+    }
+}
+
+```
