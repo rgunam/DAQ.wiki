@@ -132,4 +132,9 @@ Realiza los modificaciones anterior y anota tus observaciones.
 
 ***
 ## PARTE 2 - Envio de lecturas ADC por puerto Serie
-El objetivo es crear una aplicación en el PSoC 5LP para leer la señal analógica del potenciometro  (voltaje) y enviar el resultado de la conversión por el puerto serie.
+El objetivo es crear una aplicación en el PSoC 5LP para leer la señal analógica del potenciometro  (voltaje) y enviar el resultado de la conversión por el puerto serie. La aplicación usará un bloque ADC SAR y un bloque UART (como en el Tutorial 4). 
+
+### 1) Esquemático
+
+(https://github.com/rgunam/DAQ/blob/master/img/ADC_UART.PNG)
+
