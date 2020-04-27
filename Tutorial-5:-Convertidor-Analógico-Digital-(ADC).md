@@ -70,4 +70,6 @@ Como en los tutoriales anteriores crear en el PSoC creator un proyecto llamado `
 **3.2) Digital Output Pin**: Doble click, renombrar como `LED` y configurar como en los tutoriales anteriores para usar el LED de la tarjeta.
 
 **3.3) SAR ADC**: Doble click, renombrar como `ADC`, en `Resolution (bits)` seleccionar 8, en `Conversion rate` poner 100000 muestras por segundo (SPS: _Samples Per Second_), el rango de entrada `Input range` será `Vssa to Vdda (Single Ended)` lo que indica que podemos leer voltaje entre 0 V y el voltaje de polarización del PSoC de tipo sencillo, y como `Voltage reference` establecer `Internal Vref`.
-### 
+
+### 4) Unir componentes
+El esquemático deberá quedar como se muestra a continuación![](https://github.com/rgunam/DAQ/blob/master/img/ADC_sch.PNG)
