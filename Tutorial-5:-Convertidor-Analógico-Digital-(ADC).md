@@ -54,7 +54,20 @@ La velocidad de muestreo es relativamente baja.
 ## PARTE 1 - Indicador de nivel con ADC
 El objetivo es crear una aplicación en el PSoC 5LP para encender un LED usando un potenciometro. El LED debe encender cuando el potenciometro esté en la posición máxima y apagarse en caso contrario. La señal del potenciometro es una señal analógica (voltaje) que debe ser digitalizada empleando el ADC del PSoC.
 
-# 1) Crear un nuevo proyecto en el PSoC creator llamado `ADC_LED`.
+### 1) Crear un nuevo proyecto
 
-# 2) Agregar los siguientes componentes al esquemático:
-`SAR ADC, Analog Pin, Digital Output Pin`
+Como en los tutoriales anteriores crear en el PSoC creator un proyecto llamado `ADC_LED`.
+
+### 2) Agregar los siguientes componentes al esquemático:
+
+`SAR ADC ` ubicado en el grupo `Analog -> ADC` de la sección de componentes.
+
+`Analog Pin` y `Digital Output Pin` del grupo `Ports and Pins`.
+
+### 3) Configuración de los componentes
+**3.1) Analog Pin**: Doble click, renombrar como `POT` y en `Drive mode` seleccionar `High impedance analog`. Con ello establecemos que la entrada por donde leeremos el voltaje del potenciometro es de alta impedancia.
+
+**3.2) Digital Output Pin**: Doble click, renombrar como `LED` y configurar como en los tutoriales anteriores para usar el LED de la tarjeta.
+
+**3.3) SAR ADC**: Doble click, renombrar como `ADC`, en `Resolution (bits)` seleccionar 8, en `Conversion rate` poner 100000 muestras por segundo (SPS: _Samples Per Second_), el rango de entrada `Input range` será `Vssa to Vdda (Single Ended)` lo que indica que podemos leer voltaje entre 0 V y el voltaje de polarización del PSoC de tipo sencillo, y como `Voltage reference` establecer `Internal Vref`.
+### 
