@@ -199,3 +199,12 @@ El resultado del programa deberá ser similar mostrar una estructura similar a l
 
 En donde cada línea corresponde a un dato leído por el ADC y desplegado cada segundo en la terminal de la computadora.
 
+
+***
+# ACTIVIDAD
+Modifica la aplicación ADC + UART para que el PSoC envíe cada segundo, tanto el dato del ADC (en decimal) como el voltaje asociado (en milivolts), separados por una coma. 
+_Nota: El voltaje debe calcularse a partir de la resolución y el voltaje de referencia. Dicha operación debe realizarse en el programa principal del PSoC_.
+
+**FECHA DE ENTREGA: Viernes 1 de mayo de 2020** en el mismo formato que las entregas pasadas.
+
+
