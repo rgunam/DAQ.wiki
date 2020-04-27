@@ -117,7 +117,7 @@ int main(void)
 
 En este ejercicio es importante notar que debemos armar un circuito adicional a la tarjeta de desarrollo. Para ello, debemos emplear un potenciometro, en donde una de sus terminales de los extremos deberá estar conectada al pin `VDD` de la tarjeta, el otro extremo a `GND` de la tarjeta, y la terminal central del potenciometero conectada al pin `P3[2]` de la tarjeta.
 
-### 8) Progrmación de la tarjeta
+### 8) Programación de la tarjeta
 
 ### 9) Prueba de la apliación
 
@@ -147,7 +147,9 @@ En este caso pongamos la resolución en 12 bits y el rango `Vssa to Vdda (Single
 
 (2^12)-1 = "4095" decimal = voltaje máximo.
 
-### 3) Código
+### 3) Asignación de pines
+
+### 4) Código
 
 ```C
 #include <project.h>
@@ -186,3 +188,14 @@ int main(void)
     }
 }
 ```
+
+### 5) Programación de la tarjeta
+
+### 6) Resultado
+
+El resultado del programa deberá ser similar mostrar una estructura similar a la siguiente figura
+
+![](https://github.com/rgunam/DAQ/blob/master/img/terminal.PNG)
+
+En donde cada línea corresponde a un dato leído por el ADC y desplegado cada segundo en la terminal de la computadora.
+
