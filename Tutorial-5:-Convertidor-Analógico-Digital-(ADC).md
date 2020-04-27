@@ -73,7 +73,8 @@ Como en los tutoriales anteriores crear en el PSoC creator un proyecto llamado `
 
 ### 4) Unir componentes
 
-El esquemático deberá quedar como se muestra a continuación![](https://github.com/rgunam/DAQ/blob/master/img/ADC_sch.PNG)
+El esquemático deberá quedar como se muestra a continuación
+![](https://github.com/rgunam/DAQ/blob/master/img/ADC_sch.PNG)
 
 ### 5) Crear aplicación
 
@@ -136,5 +137,5 @@ El objetivo es crear una aplicación en el PSoC 5LP para leer la señal analógi
 
 ### 1) Esquemático
 
-(https://github.com/rgunam/DAQ/blob/master/img/ADC_UART.PNG)
+![](https://github.com/rgunam/DAQ/blob/master/img/ADC_UART.PNG)
 
