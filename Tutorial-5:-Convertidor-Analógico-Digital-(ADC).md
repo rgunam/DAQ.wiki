@@ -83,7 +83,7 @@ Construir el proyecto.
 ### 6) Escritura del código
 Editamos el archivo `main.c` con el siguiente código:
 
-```
+```C
 
 #include "project.h"
 
@@ -111,4 +111,4 @@ int main(void)
     }
 }
 
-```C
+```
