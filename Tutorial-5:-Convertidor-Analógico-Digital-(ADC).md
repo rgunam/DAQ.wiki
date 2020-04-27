@@ -112,3 +112,6 @@ int main(void)
 }
 
 ```
+### 7) Circuito de lectura
+
+En este ejercicio es importante notar que debemos armar un circuito adicional a la tarjeta de desarrollo. Para ello, debemos emplear un potenciometro, en donde una de sus terminales de los extremos deberá estar conectada al pin `VDD` de la tarjeta, el otro extremo a `GND` de la tarjeta, y la terminal central del potenciometero conectada al pin `P3[1]` de la tarjeta.
