@@ -139,3 +139,49 @@ El objetivo es crear una aplicación en el PSoC 5LP para leer la señal analógi
 
 ![](https://github.com/rgunam/DAQ/blob/master/img/ADC_UART.PNG)
 
+### 2) Configuración del ADC
+
+En este caso pongamos la resolución en 12 bits y el rango `Vssa to Vdda (Single Ended)`, lo cual corresponde a:
+
+"0" decimal = 0 volts
+(2^12)-1 = 4095 = Vdda volts.
+
+### 3) Código
+
+```C
+#include <project.h>
+#include "stdio.h"
+
+// Project Defines.
+#define FALSE  0
+#define TRUE   1
+#define OFF    0
+#define ON     1
+#define TRANSMIT_BUFFER_SIZE  256
+
+
+// Variables globales
+
+uint8 ch; /* Variable para almacenar el caracter recibido.*/
+char transmitBuffer[TRANSMIT_BUFFER_SIZE]; /*Buffer para almacenar la cadena a transmitir*/
+
+
+int main(void)
+{
+    CyGlobalIntEnable; /* Enable global interrupts. */
+    UART_1_Start(); /*Iniciamos comunicación UART*/
+    ADC_Start();
+    int16 Pot_val; //variable en donde almacenamos el
+                   // dato del ADC
+    
+    for(;;)
+    {
+       ADC_StartConvert(); // Inicia la conversión A/D
+       ADC_IsEndConversion(ADC_WAIT_FOR_RESULT); // Espera a que la conversión haya finalizado
+       Pot_val = ADC_GetResult16(); //Guarda el resultado de la conversión
+       sprintf(transmitBuffer,"%d\r\n",Pot_val);  // Convierte de entero a cadena para poder enviar por UART
+       UART_1_PutString(transmitBuffer);
+       CyDelay(1000u);
+    }
+}
+```
