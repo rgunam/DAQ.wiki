@@ -1,4 +1,4 @@
-# Convertidores analógica a dgital (ADC)
+# Convertidores analógico a digital (ADC)
 
 Un convertidor analógico a digital es un circuito electrónico que transforma una señal eléctrica continua (analógica) en una señal eléctrica digital (discretizada en tiempo (muestreo) y amplitud (cuantización)).
 
@@ -51,4 +51,10 @@ Es quasi-completamente un circuito digital
 La velocidad de muestreo es relativamente baja.
 
 ***
-## PARTE 1 - Hola mundo UART
+## PARTE 1 - Indicador de nivel con ADC
+El objetivo es crear una aplicación en el PSoC 5LP para encender un LED usando un potenciometro. El LED debe encender cuando el potenciometro esté en la posición máxima y apagarse en caso contrario. La señal del potenciometro es una señal analógica (voltaje) que debe ser digitalizada empleando el ADC del PSoC.
+
+# 1) Crear un nuevo proyecto en el PSoC creator llamado `ADC_LED`.
+
+# 2) Agregar los siguientes componentes al esquemático:
+`SAR ADC, Analog Pin, Digital Output Pin`
