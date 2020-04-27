@@ -126,4 +126,10 @@ Cuando el potenciométro este hasta el extremo donde  `VDD`  está conectado, el
 
 1. El convertidor SAR que empleamos está configurado con una resolución de 8 bits, lo que es equivalente al número decimal 255. Por tal motivo en el código, el caso verdadero se hace si el valor de `Pot_val` es mayor a 254. ¿Qué pasa si cambiamos la resolución del convertidor a 10 o 12 bits?
 
-2. El rango del ADC está configurado `Vssa to Vdda (Single Ended)`. ¿Qué pasa si lo cambiamos a `Vssa to 2.048 (Single Ended) 0 to Vref*2`?
+2. El rango del ADC está configurado `Vssa to Vdda (Single Ended)`. ¿Qué pasa si lo cambiamos a `Vssa to 2.048 (Single Ended) 0 to Vref*2`? 
+
+Realiza los modificaciones anterior y anota tus observaciones.
+
+***
+## PARTE 2 - Envio de lecturas ADC por puerto Serie
+El objetivo es crear una aplicación en el PSoC 5LP para leer la señal analógica del potenciometro  (voltaje) y enviar el resultado de la conversión por el puerto serie.
