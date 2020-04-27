@@ -144,7 +144,8 @@ El objetivo es crear una aplicación en el PSoC 5LP para leer la señal analógi
 En este caso pongamos la resolución en 12 bits y el rango `Vssa to Vdda (Single Ended)`, lo cual corresponde a:
 
 "0" decimal = 0 volts
-(2^12)-1 = 4095 = Vdda volts.
+
+(2^12)-1 = "4095" decimal = voltaje máximo.
 
 ### 3) Código
 
