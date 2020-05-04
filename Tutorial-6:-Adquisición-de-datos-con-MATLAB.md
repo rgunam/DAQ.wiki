@@ -12,4 +12,8 @@ En este tutorial encontrarás para su descarga las siguientes aplicaciones de MA
 
 **Descarga [AQUÍ](https://github.com/rgunam/DAQ/blob/master/ADC%20-%20UART.zip) la carpeta comprimida con los programas de la aplicación ADC- UART - MATLAB.**
 
-3. Un programa en el que el PSoC genera una señal senoidal a través de su convertidor Digital-Analógico, la señal es leída por el convertidor ADC del propio y microcontrolador, y los datos asociados a las lecturas son enviadas a través del puerto UART. Finalmente, los datos son recibidos por un programa de MATLAB en la computadora, quien los grafíca en tiempo real. 
+_Nota: Para la conexión del potenciométro, un extremo va a GND, el otro extremo a VDD, y el pin central a la terminal P3[2] del PSoC_. 
+
+3. Un programa en el que el PSoC genera una señal senoidal a través de su convertidor Digital-Analógico (DAC), la señal es leída por el convertidor ADC del propio y microcontrolador, y los datos asociados a las lecturas son enviadas a través del puerto UART. Finalmente, los datos son recibidos por un programa de MATLAB en la computadora, quien los grafíca en tiempo real. 
+
+**Descarga [AQUÍ](https://github.com/rgunam/DAQ/blob/master/ADC%20-%20UART.zip) la carpeta comprimida con los programas de la aplicación DAC - ADC - UART - MATLAB.**
