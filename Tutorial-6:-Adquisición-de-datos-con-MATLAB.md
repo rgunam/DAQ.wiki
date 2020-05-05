@@ -14,6 +14,16 @@ En este tutorial encontrarás para su descarga las siguientes aplicaciones de MA
 
 _Nota: Para la conexión del potenciométro, un extremo va a GND, el otro extremo a VDD, y el pin central a la terminal P3[2] del PSoC_. 
 
-3. Un programa en el que el PSoC genera una señal senoidal a través de su convertidor Digital-Analógico (DAC), la señal es leída por el convertidor ADC del propio y microcontrolador, y los datos asociados a las lecturas son enviadas a través del puerto UART. Finalmente, los datos son recibidos por un programa de MATLAB en la computadora, quien los grafíca en tiempo real. 
+3. Un programa en el que el PSoC genera una señal senoidal a través de su convertidor Digital-Analógico (DAC) en modo WAVEDAC (waveform generator DAC), la señal es leída por el convertidor ADC del propio y microcontrolador, y los datos asociados a las lecturas son enviadas a través del puerto UART. Finalmente, los datos son recibidos por un programa de MATLAB en la computadora, quien los grafíca en tiempo real. 
 
-**Descarga [AQUÍ](https://github.com/rgunam/DAQ/blob/master/ADC%20-%20UART.zip) la carpeta comprimida con los programas de la aplicación DAC - ADC - UART - MATLAB.**
+**Descarga [AQUÍ](https://github.com/rgunam/DAQ/blob/master/DAC-ADC-UART.zip) la carpeta comprimida con los programas de la aplicación DAC - ADC - UART - MATLAB.**
+
+_Nota: La señal senoidal se genera por la termina P3[6] del PSoC y debe conectarse directamente mediante un cable a la terminal P3[2] del PSoC_. 
+
+4. Un programa en el que el PSoC genera una señal analógica a través de su convertidor Digital-Analógico (DAC) en VDAC (voltage-DAC), la señal es leída por el convertidor ADC del propio y microcontrolador, y los datos asociados a las lecturas son enviadas a través del puerto UART. Finalmente, los datos son recibidos por un programa de MATLAB en la computadora, quien los grafíca en tiempo real. 
+
+**Descarga [AQUÍ](https://github.com/rgunam/DAQ/blob/master/VDAC-ADC-UART.zip) la carpeta comprimida con los programas de la aplicación VDAC - ADC - UART - MATLAB.**
+
+_Nota 1: La señal senoidal se genera por la termina P3[6] del PSoC y debe conectarse directamente mediante un cable a la terminal P3[2] del PSoC_. 
+
+_Nota 2: El programa genera una señal rampa creada a partir de un simple ciclo `for`. Prueba quitando el ciclo y escribiendo el valor del DAC para diferentes valores._
